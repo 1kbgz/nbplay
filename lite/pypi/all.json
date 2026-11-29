@@ -5,19 +5,19 @@
         {
           "comment_text": "",
           "digests": {
-            "md5": "2863ac1feed27dafc5eecbc4fbd09ab5",
-            "sha256": "1ac6b0b79627eefc6b0033b23a9bb77818bb5b351956fc10e03716cdfd6bd32b"
+            "md5": "dbfede99bd80498835616635f8c80ae3",
+            "sha256": "98293801035fd071c3c7933daf09397c7a70cb112e524b875c7b9284f4cea1fd"
           },
           "downloads": -1,
           "filename": "nbplay-0.4.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "has_sig": false,
-          "md5_digest": "2863ac1feed27dafc5eecbc4fbd09ab5",
+          "md5_digest": "dbfede99bd80498835616635f8c80ae3",
           "packagetype": "bdist_wheel",
           "python_version": "py3",
           "requires_python": ">=3.11",
-          "size": 323825,
-          "upload_time": "2026-11-17T15:15:58.573082Z",
-          "upload_time_iso_8601": "2026-11-17T15:15:58.573082Z",
+          "size": 323817,
+          "upload_time": "2026-11-29T17:42:50.830405Z",
+          "upload_time_iso_8601": "2026-11-29T17:42:50.830405Z",
           "url": "./nbplay-0.4.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl",
           "yanked": false,
           "yanked_reason": null
