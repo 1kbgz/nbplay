@@ -840,7 +840,7 @@ useful.</p></li>
 <section id="wasm-binding-layer">
 <h2>WASM binding layer<a class="headerlink" href="#wasm-binding-layer" title="Link to this heading">¶</a></h2>
 <p>The WASM crate is configured by <code class="docutils literal notranslate"><span class="pre">js/Cargo.toml</span></code>. It depends on the shared Rust
-core and pins <code class="docutils literal notranslate"><span class="pre">wasm-bindgen</span> <span class="pre">=</span> <span class="pre">0.2.121</span></code>, which must match the installed
+core and pins <code class="docutils literal notranslate"><span class="pre">wasm-bindgen</span> <span class="pre">=</span> <span class="pre">0.2.130</span></code>, which must match the installed
 <code class="docutils literal notranslate"><span class="pre">wasm-bindgen-cli</span></code> used by <code class="docutils literal notranslate"><span class="pre">pnpm</span> <span class="pre">build:wasm-bindgen</span></code>.</p>
 <p><code class="docutils literal notranslate"><span class="pre">js/src/rust/web_audio.rs</span></code> exposes <code class="docutils literal notranslate"><span class="pre">WasmAudioOutput</span></code>. It creates a browser
 <code class="docutils literal notranslate"><span class="pre">AudioContext</span></code>, renders a looped buffer for a selected oscillator type, connects

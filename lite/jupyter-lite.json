@@ -2,7 +2,7 @@
   "jupyter-config-data": {
     "appName": "nbplay",
     "appUrl": "./lab",
-    "appVersion": "0.8.7",
+    "appVersion": "0.8.8",
     "baseUrl": "./",
     "contentsAllJsonFile": "all.json",
     "defaultKernelName": "python",
@@ -409,7 +409,7 @@
     "litePluginSettings": {
       "@jupyterlite/pyodide-kernel-extension:kernel": {
         "pipliteUrls": [
-          "./pypi/all.json?sha256=552bc2ae6a8990df19b29e8252d16fdd915328db21a9ce9adc1698fb77fbb2a6",
+          "./pypi/all.json?sha256=5f070aaa68d1e52f5cfa5ca18c8b475862d0ff2f777ca15c1d2d20cbe3100845",
           "./extensions/@jupyterlite/pyodide-kernel-extension/static/pypi/all.json?sha256=2eef5d56d249d64b3f88bb6036c70b54bd5b8ccbc243157e6fc77a4743e6eec7"
         ]
       }
@@ -417,11 +417,11 @@
     "versionInfo": {
       "@jupyter-notebook/application": {
         "label": "Jupyter Notebook",
-        "version": "7.6.4"
+        "version": "7.6.6"
       },
       "@jupyterlab/application": {
         "label": "JupyterLab",
-        "version": "4.6.5"
+        "version": "4.6.7"
       }
     }
   },
