@@ -299,7 +299,7 @@ The PyO3 classes exposed through `nbplay/__init__.py` are:
 ## WASM binding layer
 
 The WASM crate is configured by `js/Cargo.toml`. It depends on the shared Rust
-core and pins `wasm-bindgen = 0.2.121`, which must match the installed
+core and pins `wasm-bindgen = 0.2.130`, which must match the installed
 `wasm-bindgen-cli` used by `pnpm build:wasm-bindgen`.
 
 `js/src/rust/web_audio.rs` exposes `WasmAudioOutput`. It creates a browser
