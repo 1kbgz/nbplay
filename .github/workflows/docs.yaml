@@ -29,7 +29,7 @@ jobs:
       - name: Download distributions
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2
         with:
-          pattern: dist-ubuntu-24.04
+          pattern: dist-ubuntu-24.04-3.11
           merge-multiple: true
           path: dist
           run-id: ${{ github.event.workflow_run.id }}
@@ -40,7 +40,7 @@ jobs:
       - name: Download Pyodide wheel
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8
         with:
-          pattern: dist-pyodide
+          pattern: dist-pyodide-3.14
           merge-multiple: true
           path: dist/pyodide
           run-id: ${{ github.event.workflow_run.id }}
@@ -53,8 +53,8 @@ jobs:
         run: |
           run_id=$(gh run list --workflow "Build Status" --branch main --status success --limit 1 --json databaseId --jq '.[0].databaseId')
           echo "using Build Status run $run_id"
-          gh run download "$run_id" --name dist-ubuntu-24.04 --dir dist
-          gh run download "$run_id" --name dist-pyodide --dir dist/pyodide
+          gh run download "$run_id" --name dist-ubuntu-24.04-3.11 --dir dist
+          gh run download "$run_id" --name dist-pyodide-3.14 --dir dist/pyodide
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         if: github.event_name == 'workflow_dispatch'
