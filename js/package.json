@@ -25,13 +25,8 @@
     "access": "public"
   },
   "scripts": {
-<<<<<<< before updating
-    "setup": "cargo install -f wasm-bindgen-cli --version 0.2.129 --locked",
-    "build:clean": "node -e \"const fs=require('fs'); fs.rmSync('dist',{recursive:true,force:true})\"",
-=======
     "setup": "cargo install -f wasm-bindgen-cli --version 0.2.130 --locked",
     "build:clean": "node -e \"const fs=require('fs'); fs.rmSync('dist',{recursive:true,force:true}); fs.rmSync('../nbplay/extension',{recursive:true,force:true})\"",
->>>>>>> after updating
     "build:debug": "node build.mjs --debug",
     "build:rust": "cargo build --release --all-features --target wasm32-unknown-unknown --target-dir ../target",
     "build:wasm-bindgen": "wasm-bindgen ../target/wasm32-unknown-unknown/release/nbplay.wasm --out-dir ./dist/pkg --target web",
